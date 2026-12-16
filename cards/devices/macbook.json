@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook",
-  "updatedAt": "2026-12-16T07:04:29.761Z",
+  "updatedAt": "2026-12-16T07:05:26.773Z",
   "totals": {
-    "totalTokens": 28798570795,
-    "inputTokens": 778926852,
-    "outputTokens": 114870553,
+    "totalTokens": 28800945472,
+    "inputTokens": 778949945,
+    "outputTokens": 114873122,
     "cacheCreationTokens": 476672944,
-    "cacheReadTokens": 27416059345,
-    "totalCost": 9092.603626998402
+    "cacheReadTokens": 27418404942,
+    "totalCost": 9092.877053798402
   },
   "daily": [
     {
@@ -8439,12 +8439,12 @@
     },
     {
       "period": "2026-12-16",
-      "totalTokens": 259750427,
-      "inputTokens": 2694595,
-      "outputTokens": 799787,
+      "totalTokens": 262125104,
+      "inputTokens": 2717688,
+      "outputTokens": 802356,
       "cacheCreationTokens": 7819551,
-      "cacheReadTokens": 248305839,
-      "totalCost": 83.76708371900003,
+      "cacheReadTokens": 250651436,
+      "totalCost": 84.04051051900001,
       "modelBreakdowns": [
         {
           "modelName": "claude-sonnet-5-5",
@@ -8478,22 +8478,22 @@
         },
         {
           "modelName": "gemini-4-hydrogen",
-          "cost": 6.698175374999999,
+          "cost": 6.899742074999999,
           "totalTokens": 0,
-          "inputTokens": 1286197,
-          "outputTokens": 53072,
+          "inputTokens": 1304312,
+          "outputTokens": 53750,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 48740065,
+          "cacheReadTokens": 50655721,
           "totalCost": 0
         },
         {
           "modelName": "gpt-6.2-sol",
-          "cost": 0.29585649999999997,
+          "cost": 0.3677166,
           "totalTokens": 0,
-          "inputTokens": 105278,
-          "outputTokens": 3733,
+          "inputTokens": 110256,
+          "outputTokens": 5624,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 479705,
+          "cacheReadTokens": 909646,
           "totalCost": 0
         },
         {
@@ -8511,7 +8511,7 @@
   ],
   "toolDaily": {
     "Codex": {
-      "undefined": 14.0275976
+      "undefined": 14.0897506
     },
     "Gemini": {
       "undefined": 0.0155508
