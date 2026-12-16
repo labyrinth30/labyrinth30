@@ -26,6 +26,10 @@
   - 친구들과 예약 일정을 공유하고, 준비 상태부터 성공 여부까지 함께 확인하는 앱
   - [GitHub](https://github.com/mash-up-kr/HGDGDS-Node)
 
+### AI Coding Usage
+
+<img width="100%" src="https://raw.githubusercontent.com/labyrinth30/labyrinth30/main/cards/ai-usage-full.svg" alt="AI coding token usage" />
+
 ### Experiences
 
 #### Community
