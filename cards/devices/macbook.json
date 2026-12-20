@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook",
-  "updatedAt": "2026-12-19T00:37:10.780Z",
+  "updatedAt": "2026-12-20T00:37:11.048Z",
   "totals": {
-    "totalTokens": 29829976430,
-    "inputTokens": 789363755,
-    "outputTokens": 117746920,
-    "cacheCreationTokens": 509066043,
-    "cacheReadTokens": 28401538678,
-    "totalCost": 9523.671119423403
+    "totalTokens": 29879973463,
+    "inputTokens": 791016092,
+    "outputTokens": 117830461,
+    "cacheCreationTokens": 509390443,
+    "cacheReadTokens": 28449400635,
+    "totalCost": 9532.353009098404
   },
   "daily": [
     {
@@ -8666,6 +8666,68 @@
           "outputTokens": 2918,
           "cacheCreationTokens": 33267,
           "cacheReadTokens": 5661,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-19",
+      "totalTokens": 46167377,
+      "inputTokens": 1257596,
+      "outputTokens": 76678,
+      "cacheCreationTokens": 73557,
+      "cacheReadTokens": 44684928,
+      "totalCost": 6.699590774999999,
+      "modelBreakdowns": [
+        {
+          "modelName": "gemini-4-hydrogen",
+          "cost": 6.273846074999999,
+          "totalTokens": 0,
+          "inputTokens": 1257580,
+          "outputTokens": 68691,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 44168781,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.42574470000000003,
+          "totalTokens": 0,
+          "inputTokens": 16,
+          "outputTokens": 7987,
+          "cacheCreationTokens": 73557,
+          "cacheReadTokens": 516147,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-20",
+      "totalTokens": 3829656,
+      "inputTokens": 394741,
+      "outputTokens": 6863,
+      "cacheCreationTokens": 250843,
+      "cacheReadTokens": 3177029,
+      "totalCost": 1.9822988999999995,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 1.3862348999999996,
+          "totalTokens": 0,
+          "inputTokens": 30,
+          "outputTokens": 6510,
+          "cacheCreationTokens": 250843,
+          "cacheReadTokens": 3177029,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-hydrogen",
+          "cost": 0.596064,
+          "totalTokens": 0,
+          "inputTokens": 394711,
+          "outputTokens": 353,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
           "totalCost": 0
         }
       ]
