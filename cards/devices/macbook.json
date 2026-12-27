@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook",
-  "updatedAt": "2026-12-26T00:37:14.751Z",
+  "updatedAt": "2026-12-27T00:37:12.769Z",
   "totals": {
-    "totalTokens": 33625706903,
-    "inputTokens": 805903867,
-    "outputTokens": 130606993,
+    "totalTokens": 33626987467,
+    "inputTokens": 806012647,
+    "outputTokens": 130609098,
     "cacheCreationTokens": 635182443,
-    "cacheReadTokens": 32041343637,
-    "totalCost": 11095.634513765406
+    "cacheReadTokens": 32042513316,
+    "totalCost": 11097.056825365406
   },
   "daily": [
     {
@@ -9274,6 +9274,27 @@
           "outputTokens": 4238,
           "cacheCreationTokens": 0,
           "cacheReadTokens": 1073683,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-27",
+      "totalTokens": 1280564,
+      "inputTokens": 108780,
+      "outputTokens": 2105,
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1169679,
+      "totalCost": 1.4223116,
+      "modelBreakdowns": [
+        {
+          "modelName": "gpt-6.3-astra",
+          "cost": 1.4223116,
+          "totalTokens": 0,
+          "inputTokens": 108780,
+          "outputTokens": 2105,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1169679,
           "totalCost": 0
         }
       ]
